@@ -1,0 +1,8 @@
+{
+  "appId": "com.visorodriguez.asistencias",
+  "appName": "Control Asistencias Viso Rodríguez",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
